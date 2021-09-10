@@ -20,6 +20,7 @@ Route::get('/', function () {
 });
 
 Route::get('/portal/page/{slug}', [PortalController::class, 'Page']);
+Route::get('/portal/{slug}', [PortalController::class, 'Portal']);
 
 Route::group(['prefix' => 'admin'], function () {
     Voyager::routes();

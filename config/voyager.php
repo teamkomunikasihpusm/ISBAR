@@ -217,6 +217,7 @@ return [
           'image/gif',
           'image/bmp',
           'video/mp4',
+          'application/pdf',
         ],
         //Path for media-manager. Relative to the filesystem.
         'path'                => '/',
